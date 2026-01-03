@@ -210,32 +210,32 @@ class ConsoleLogger:
         if ConsoleLogger._motorNotifier is not None:
             ConsoleLogger._motorNotifier.stop()
 
-    @property
-    def isSimulation(self) -> bool:
+    @staticmethod
+    def isSimulation() -> bool:
         """
         Check if the code is running in simulation.
         :return: True if running in simulation, False otherwise.
         """
         return not ConsoleLogger._isReal
 
-    @property
-    def isReal(self) -> bool:
+    @staticmethod
+    def isReal() -> bool:
         """
         Check if the code is running on real hardware.
         :return: True if running on real hardware, False otherwise.
         """
         return ConsoleLogger._isReal
 
-    @property
-    def isRunningOnField(self) -> bool:
+    @staticmethod
+    def isRunningOnField() -> bool:
         """
         Check if the robot is running on the field.
         :return: True if running on the field, False otherwise.
         """
         return ConsoleLogger._runningOnField.value
 
-    @property
-    def isRunningOnProdBot(self) -> bool:
+    @staticmethod
+    def isRunningOnProdBot() -> bool:
         """
         Check if the robot is running on the production robot.
         This is checked through the roborio comment string. If it is not "DEV", we default to True (production bot).
