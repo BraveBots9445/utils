@@ -10,8 +10,8 @@ from wpilib import (
     RobotController,
 )
 
-from Cache import Cache
-from LoggableMotor import LoggableMotor
+from utils.Cache import Cache
+from utils.LoggableMotor import LoggableMotor
 
 
 class SeverityLevel(Enum):
