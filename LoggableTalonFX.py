@@ -6,8 +6,8 @@ from phoenix6.status_signal import StatusSignal
 
 from ntcore import NetworkTableInstance
 
-from utils.ConsoleLogger import ConsoleLogger
-from utils.LoggableMotor import LoggableMotor
+from .ConsoleLogger import ConsoleLogger
+from .LoggableMotor import LoggableMotor
 
 
 class LoggingVerbosity(Enum):
