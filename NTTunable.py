@@ -3,7 +3,7 @@ from typing import Any, Callable
 from ntcore.util import ntproperty
 from ntcore import NetworkTableInstance, NetworkTableType
 
-from ConsoleLogger import ConsoleLogger
+from utils.ConsoleLogger import ConsoleLogger
 
 
 def nttunable(
